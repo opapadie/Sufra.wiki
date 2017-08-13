@@ -7,3 +7,7 @@ Ochelarii de yoga - Cine a venit astăzi la oră?
 Ritual de dimineață: Ne spălăm bine pe față, pe urechi, trezim degetele și le lăsăm să danseze. Stoarcem niște suc de portocale.
 
 ![](https://github.com/opapadie/Sufra/blob/master/apus-lempes.jpg)
+
+
+
+
